@@ -1,6 +1,11 @@
-# 中国 Play 商店规则
-DOMAIN-SUFFIX,xn--ngstr-lra8j.com
-DOMAIN-SUFFIX,googleapis.cn
+# google Play 商店规则
+DOMAIN,googleplay.com
+DOMAIN,xn--ngstr-lra8j.com
+DOMAIN,play-fe.googleapis.com
+DOMAIN,play-games.googleusercontent.com
+DOMAIN,play-lh.googleusercontent.com
+DOMAIN,play.google.com
+DOMAIN,play.googleapis.com
 
 # dnshe
 DOMAIN-SUFFIX,dnshe.com
