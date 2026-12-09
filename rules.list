@@ -1,4 +1,5 @@
 # google Play 商店规则
+DOMAIN-SUFFIX,googleapis.cn
 DOMAIN,googleplay.com
 DOMAIN,xn--ngstr-lra8j.com
 DOMAIN,play-fe.googleapis.com
